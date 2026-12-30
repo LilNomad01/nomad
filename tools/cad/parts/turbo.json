@@ -1,0 +1,308 @@
+{
+ "id": "turbo",
+ "title": "Turbocompressor Garrett GT2860R",
+ "parts": [
+  {
+   "id": "atuador",
+   "name": "Atuador da wastegate",
+   "explode": [
+    0.0,
+    0.0,
+    130.0
+   ],
+   "stage": 0,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "carcaca_compressor",
+   "name": "Carca\u00e7a do compressor",
+   "explode": [
+    130.0,
+    0.0,
+    0.0
+   ],
+   "stage": 0,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "carcaca_turbina",
+   "name": "Carca\u00e7a da turbina",
+   "explode": [
+    -140.0,
+    0.0,
+    0.0
+   ],
+   "stage": 0,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "abracadeira",
+   "name": "Abra\u00e7adeira V-band",
+   "explode": [
+    -200.0,
+    0.0,
+    0.0
+   ],
+   "stage": 0,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "wastegate",
+   "name": "V\u00e1lvula wastegate",
+   "explode": [
+    -60.0,
+    0.0,
+    110.0
+   ],
+   "stage": 1,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "conexoes",
+   "name": "Conex\u00f5es de \u00f3leo e \u00e1gua",
+   "explode": [
+    0.0,
+    0.0,
+    80.0
+   ],
+   "stage": 1,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "rotor_compressor",
+   "name": "Rotor do compressor",
+   "explode": [
+    70.0,
+    0.0,
+    0.0
+   ],
+   "stage": 1,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "placa_traseira",
+   "name": "Placa traseira do compressor",
+   "explode": [
+    40.0,
+    0.0,
+    0.0
+   ],
+   "stage": 2,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "rotor_turbina",
+   "name": "Rotor da turbina e eixo",
+   "explode": [
+    -80.0,
+    0.0,
+    0.0
+   ],
+   "stage": 2,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "protetor_calor",
+   "name": "Protetor de calor",
+   "explode": [
+    -40.0,
+    0.0,
+    0.0
+   ],
+   "stage": 2,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "rolamentos",
+   "name": "Cartucho de rolamentos de esferas",
+   "explode": [
+    0.0,
+    0.0,
+    -95.0
+   ],
+   "stage": 3,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "chra",
+   "name": "Carca\u00e7a central (CHRA)",
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stage": 4,
+   "layer": "exterior",
+   "minor": false
+  }
+ ],
+ "items": {
+  "rotor_compressor|m|0": {
+   "material": "aluminum_machined",
+   "smooth": false
+  },
+  "rotor_compressor|m|1": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "rotor_turbina|m|2": {
+   "material": "inconel_hot",
+   "smooth": false
+  },
+  "rotor_turbina|m|3": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "rolamentos|m|4": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "rolamentos|pistas|5": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "rolamentos|esferas|6": {
+   "material": "chrome",
+   "smooth": false
+  },
+  "carcaca_compressor|m|7": {
+   "material": "aluminum_cast",
+   "smooth": false
+  },
+  "placa_traseira|m|8": {
+   "material": "aluminum_machined",
+   "smooth": false
+  },
+  "chra|m|9": {
+   "material": "iron_cast",
+   "smooth": false
+  },
+  "conexoes|m|10": {
+   "material": "zinc_plated",
+   "smooth": false
+  },
+  "conexoes|m|11": {
+   "material": "brass",
+   "smooth": false
+  },
+  "conexoes|m|12": {
+   "material": "brass",
+   "smooth": false
+  },
+  "carcaca_turbina|m|13": {
+   "material": "iron_ni_resist",
+   "smooth": false
+  },
+  "abracadeira|m|14": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "protetor_calor|m|15": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "wastegate|m|16": {
+   "material": "inconel",
+   "smooth": false
+  },
+  "atuador|m|17": {
+   "material": "paint_black",
+   "smooth": false
+  },
+  "atuador|m|18": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "atuador|m|19": {
+   "material": "zinc_plated",
+   "smooth": false
+  }
+ },
+ "motions": {
+  "rotor_compressor~m": {
+   "kind": "rotate",
+   "drive": "eixo",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": 1
+  },
+  "rotor_turbina~m": {
+   "kind": "rotate",
+   "drive": "eixo",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": 1
+  },
+  "rolamentos~pistas": {
+   "kind": "rotate",
+   "drive": "eixo",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": 1
+  },
+  "rolamentos~esferas": {
+   "kind": "rotate",
+   "drive": "eixo",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": 0.42
+  }
+ },
+ "extra": {
+  "drivers": {
+   "eixo": {
+    "label": "eixo do rotor",
+    "rpm": 60
+   }
+  },
+  "dimensions": {
+   "compressor_inducer": 47,
+   "compressor_exducer": 60,
+   "turbine_inducer": 54,
+   "turbine_exducer": 47
+  }
+ }
+}

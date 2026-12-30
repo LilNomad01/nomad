@@ -1,0 +1,12 @@
+{
+  "name": "nomad-cad-tools",
+  "private": true,
+  "type": "module",
+  "description": "Build-time only: packs the CadQuery models into the compressed GLB library (not part of the app).",
+  "dependencies": {
+    "@gltf-transform/core": "4.2.1",
+    "@gltf-transform/extensions": "4.2.1",
+    "@gltf-transform/functions": "4.2.1",
+    "meshoptimizer": "0.22.0"
+  }
+}

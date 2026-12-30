@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NOMADURL</key><string>http://localhost:3000</string>
+	<key>BGTaskSchedulerPermittedIdentifiers</key><array><string>com.viniciusgullo.nomad.olhar</string></array>
+	<key>UIBackgroundModes</key><array><string>fetch</string></array>
+	<key>ITSAppUsesNonExemptEncryption</key><false/>
+	<key>NSMicrophoneUsageDescription</key><string>Para você falar com o NOMAD. O microfone só abre quando você toca em falar.</string>
+	<key>NSSpeechRecognitionUsageDescription</key><string>Para transformar a sua fala em texto e mandar ao NOMAD.</string>
+	<key>NSFaceIDUsageDescription</key><string>Para abrir o NOMAD só com você.</string>
+	<key>NSCameraUsageDescription</key><string>Para o NOMAD ver o que você mostra na ligação, e para os gestos do Laboratório 3D. Só liga quando você toca no botão da câmera.</string>
+</dict>
+</plist>

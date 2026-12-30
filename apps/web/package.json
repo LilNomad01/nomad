@@ -1,0 +1,43 @@
+{
+  "name": "@nomad/web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node face-assets.mjs && next dev -H 127.0.0.1 -p 3000",
+    "build": "node face-assets.mjs && (test \"$VERCEL_ENV\" != production || test \"$NOMAD_SKIP_MIGRATE\" = 1 || (cd ../.. && npx tsx scripts/migrate.ts)) && next build",
+    "start": "next start -H 127.0.0.1 -p 3000"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@nomad/connectors": "workspace:*",
+    "@nomad/core": "workspace:*",
+    "@nomad/database": "workspace:*",
+    "@nomad/memory": "workspace:*",
+    "@nomad/orchestrator": "workspace:*",
+    "@nomad/security": "workspace:*",
+    "@nomad/shared": "workspace:*",
+    "@nomad/worker": "workspace:*",
+    "@simplewebauthn/browser": "^13.3.0",
+    "@vladmandic/face-api": "1.7.15",
+    "d3-force": "^3.0.1",
+    "drizzle-orm": "^0.45.4",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "three": "0.187.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/d3-force": "^3.0.10",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/three": "^0.187.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.3"
+  }
+}

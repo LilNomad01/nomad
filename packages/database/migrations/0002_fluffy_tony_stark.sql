@@ -1,0 +1,1 @@
+ALTER TABLE "runtime" ADD COLUMN "next_check_at" timestamp with time zone;

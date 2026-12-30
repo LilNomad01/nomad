@@ -1,0 +1,48 @@
+{
+  "name": "nomad",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "db:generate": "drizzle-kit generate --config packages/database/drizzle.config.ts",
+    "db:migrate": "tsx --env-file-if-exists=.env scripts/migrate.ts",
+    "computer:check": "node --env-file-if-exists=.env --import tsx scripts/computer-check.ts",
+    "nomad": "tsx --env-file-if-exists=.env scripts/cli.ts",
+    "mcp": "tsx --env-file-if-exists=.env apps/mcp-server/src/main.ts",
+    "worker": "tsx --env-file-if-exists=.env apps/worker/src/main.ts",
+    "copia": "tsx --env-file-if-exists=.env scripts/copia.ts",
+    "restaurar": "tsx --env-file-if-exists=.env scripts/copia.ts restaurar",
+    "web": "pnpm --filter @nomad/web dev",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "build:cloud": "node scripts/build-cloud.mjs",
+    "first-flow": "tsx --env-file-if-exists=.env scripts/first-flow.ts"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@types/node": "^22",
+    "@types/pg": "^8",
+    "esbuild": "^0.25",
+    "drizzle-kit": "^0.31.11",
+    "tsx": "^4",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.2",
+    "smol-toml": "^1"
+  },
+  "dependencies": {
+    "@nomad/shared": "workspace:*",
+    "@nomad/database": "workspace:*",
+    "@nomad/security": "workspace:*",
+    "@nomad/memory": "workspace:*",
+    "@nomad/orchestrator": "workspace:*",
+    "@nomad/connectors": "workspace:*",
+    "@nomad/core": "workspace:*",
+    "@nomad/mcp-server": "workspace:*",
+    "@nomad/worker": "workspace:*",
+    "drizzle-orm": "^0.45.4",
+    "zod": "^4.6.7"
+  }
+}

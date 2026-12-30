@@ -1,0 +1,1 @@
+{"name":"@nomad/security","version":"0.1.0","private":true,"type":"module","exports":{".":"./src/index.ts"},"dependencies":{"@nomad/database":"workspace:*","@nomad/shared":"workspace:*","@simplewebauthn/server":"^13.3.3","drizzle-orm":"^0.45.4"}}

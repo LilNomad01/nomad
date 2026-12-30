@@ -1,0 +1,20 @@
+{
+  "name": "@nomad/mcp-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/server.ts"
+  },
+  "dependencies": {
+    "@nomad/shared": "workspace:*",
+    "@nomad/database": "workspace:*",
+    "@nomad/security": "workspace:*",
+    "@nomad/memory": "workspace:*",
+    "@nomad/orchestrator": "workspace:*",
+    "@modelcontextprotocol/server": "^2.5.0",
+    "drizzle-orm": "^0.45.4",
+    "zod": "^4.6.7",
+    "@nomad/core": "workspace:*"
+  }
+}

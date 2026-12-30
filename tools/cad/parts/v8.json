@@ -1,0 +1,3717 @@
+{
+ "id": "v8",
+ "title": "Motor V8 GM Vortec 5300 (LM7)",
+ "parts": [
+  {
+   "id": "coletor_admissao",
+   "name": "Coletor de admiss\u00e3o",
+   "explode": [
+    0.0,
+    0.0,
+    330.0
+   ],
+   "stage": 0,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "corpo_borboleta",
+   "name": "Corpo de borboleta",
+   "explode": [
+    -230.0,
+    0.0,
+    300.0
+   ],
+   "stage": 0,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "bobinas",
+   "name": "Bobinas de igni\u00e7\u00e3o e cabos",
+   "explode": [
+    0.0,
+    0.0,
+    470.0
+   ],
+   "stage": 0,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "tampa_valvulas_e",
+   "name": "Tampa de v\u00e1lvulas esquerda",
+   "explode": [
+    0.0,
+    -381.8376618407357,
+    381.8376618407357
+   ],
+   "stage": 1,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "tampa_valvulas_d",
+   "name": "Tampa de v\u00e1lvulas direita",
+   "explode": [
+    0.0,
+    381.8376618407357,
+    381.8376618407357
+   ],
+   "stage": 1,
+   "layer": "exterior",
+   "minor": true
+  },
+  {
+   "id": "escape_e",
+   "name": "Coletor de escape esquerdo",
+   "explode": [
+    0.0,
+    -230.0,
+    -60.0
+   ],
+   "stage": 1,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "escape_d",
+   "name": "Coletor de escape direito",
+   "explode": [
+    0.0,
+    230.0,
+    -60.0
+   ],
+   "stage": 1,
+   "layer": "exterior",
+   "minor": true
+  },
+  {
+   "id": "tampa_distribuicao",
+   "name": "Tampa da distribui\u00e7\u00e3o",
+   "explode": [
+    -260.0,
+    0.0,
+    0.0
+   ],
+   "stage": 2,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "bomba_agua",
+   "name": "Bomba d'\u00e1gua",
+   "explode": [
+    -330.0,
+    0.0,
+    120.0
+   ],
+   "stage": 1,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "balanceiro",
+   "name": "Polia e amortecedor de vibra\u00e7\u00e3o",
+   "explode": [
+    -420.0,
+    0.0,
+    -40.0
+   ],
+   "stage": 1,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "velas",
+   "name": "Velas de igni\u00e7\u00e3o",
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stage": 2,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "carter",
+   "name": "C\u00e1rter",
+   "explode": [
+    0.0,
+    0.0,
+    -260.0
+   ],
+   "stage": 2,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "volante",
+   "name": "Placa flex\u00edvel (volante)",
+   "explode": [
+    330.0,
+    0.0,
+    0.0
+   ],
+   "stage": 2,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "balancins_e",
+   "name": "Balancins esquerdos",
+   "explode": [
+    0.0,
+    -318.1980515339464,
+    318.1980515339464
+   ],
+   "stage": 2,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "balancins_d",
+   "name": "Balancins direitos",
+   "explode": [
+    0.0,
+    318.1980515339464,
+    318.1980515339464
+   ],
+   "stage": 2,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "varetas_e",
+   "name": "Varetas esquerdas",
+   "explode": [
+    0.0,
+    -339.4112549695428,
+    339.4112549695428
+   ],
+   "stage": 3,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "varetas_d",
+   "name": "Varetas direitas",
+   "explode": [
+    0.0,
+    339.4112549695428,
+    339.4112549695428
+   ],
+   "stage": 3,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "cabecote_e",
+   "name": "Cabe\u00e7ote esquerdo",
+   "explode": [
+    0.0,
+    -190.91883092036784,
+    190.91883092036784
+   ],
+   "stage": 3,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "cabecote_d",
+   "name": "Cabe\u00e7ote direito",
+   "explode": [
+    0.0,
+    190.91883092036784,
+    190.91883092036784
+   ],
+   "stage": 3,
+   "layer": "exterior",
+   "minor": true
+  },
+  {
+   "id": "valvulas_e",
+   "name": "V\u00e1lvulas e molas esquerdas",
+   "explode": [
+    0.0,
+    -289.9137802864845,
+    289.9137802864845
+   ],
+   "stage": 4,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "valvulas_d",
+   "name": "V\u00e1lvulas e molas direitas",
+   "explode": [
+    0.0,
+    289.9137802864845,
+    289.9137802864845
+   ],
+   "stage": 4,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "tuchos",
+   "name": "Tuchos de rolete",
+   "explode": [
+    0.0,
+    0.0,
+    250.0
+   ],
+   "stage": 4,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "corrente",
+   "name": "Engrenagens e corrente de comando",
+   "explode": [
+    -200.0,
+    0.0,
+    60.0
+   ],
+   "stage": 4,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "comando",
+   "name": "Comando de v\u00e1lvulas",
+   "explode": [
+    -560.0,
+    0.0,
+    240.0
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "capas_mancal",
+   "name": "Capas dos mancais",
+   "explode": [
+    0.0,
+    0.0,
+    -170.0
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "pistao_1",
+   "name": "Pist\u00e3o 1",
+   "explode": [
+    0.0,
+    -183.84776310850236,
+    183.84776310850236
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "biela_1",
+   "name": "Biela 1",
+   "explode": [
+    0.0,
+    -106.06601717798213,
+    106.06601717798213
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "pistao_2",
+   "name": "Pist\u00e3o 2",
+   "explode": [
+    0.0,
+    183.84776310850236,
+    183.84776310850236
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "biela_2",
+   "name": "Biela 2",
+   "explode": [
+    0.0,
+    106.06601717798213,
+    106.06601717798213
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "pistao_3",
+   "name": "Pist\u00e3o 3",
+   "explode": [
+    0.0,
+    -183.84776310850236,
+    183.84776310850236
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "biela_3",
+   "name": "Biela 3",
+   "explode": [
+    0.0,
+    -106.06601717798213,
+    106.06601717798213
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "pistao_4",
+   "name": "Pist\u00e3o 4",
+   "explode": [
+    0.0,
+    183.84776310850236,
+    183.84776310850236
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "biela_4",
+   "name": "Biela 4",
+   "explode": [
+    0.0,
+    106.06601717798213,
+    106.06601717798213
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "pistao_5",
+   "name": "Pist\u00e3o 5",
+   "explode": [
+    0.0,
+    -183.84776310850236,
+    183.84776310850236
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "biela_5",
+   "name": "Biela 5",
+   "explode": [
+    0.0,
+    -106.06601717798213,
+    106.06601717798213
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "pistao_6",
+   "name": "Pist\u00e3o 6",
+   "explode": [
+    0.0,
+    183.84776310850236,
+    183.84776310850236
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "biela_6",
+   "name": "Biela 6",
+   "explode": [
+    0.0,
+    106.06601717798213,
+    106.06601717798213
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "pistao_7",
+   "name": "Pist\u00e3o 7",
+   "explode": [
+    0.0,
+    -183.84776310850236,
+    183.84776310850236
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "biela_7",
+   "name": "Biela 7",
+   "explode": [
+    0.0,
+    -106.06601717798213,
+    106.06601717798213
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "pistao_8",
+   "name": "Pist\u00e3o 8",
+   "explode": [
+    0.0,
+    183.84776310850236,
+    183.84776310850236
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "biela_8",
+   "name": "Biela 8",
+   "explode": [
+    0.0,
+    106.06601717798213,
+    106.06601717798213
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": true
+  },
+  {
+   "id": "virabrequim",
+   "name": "Virabrequim",
+   "explode": [
+    0.0,
+    0.0,
+    -330.0
+   ],
+   "stage": 6,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "bloco",
+   "name": "Bloco do motor",
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stage": 7,
+   "layer": "exterior",
+   "minor": false
+  }
+ ],
+ "items": {
+  "bloco|m|0": {
+   "material": "iron_cast",
+   "smooth": false
+  },
+  "bloco|m|1": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "bloco|m|2": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "bloco|m|3": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "bloco|m|4": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "bloco|m|5": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "bloco|m|6": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "virabrequim|m|7": {
+   "material": "iron_cast",
+   "smooth": false
+  },
+  "virabrequim|m|8": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "pistao_1|m|9": {
+   "material": "aluminum_machined",
+   "smooth": false
+  },
+  "pistao_1|m|10": {
+   "material": "moly_coating",
+   "smooth": false
+  },
+  "pistao_1|m|11": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "pistao_1|m|12": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_1|m|13": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_1|m|14": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "biela_1|m|15": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "biela_1|m|16": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "biela_1|m|17": {
+   "material": "copper",
+   "smooth": false
+  },
+  "pistao_2|m|18": {
+   "material": "aluminum_machined",
+   "smooth": false
+  },
+  "pistao_2|m|19": {
+   "material": "moly_coating",
+   "smooth": false
+  },
+  "pistao_2|m|20": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "pistao_2|m|21": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_2|m|22": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_2|m|23": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "biela_2|m|24": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "biela_2|m|25": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "biela_2|m|26": {
+   "material": "copper",
+   "smooth": false
+  },
+  "pistao_3|m|27": {
+   "material": "aluminum_machined",
+   "smooth": false
+  },
+  "pistao_3|m|28": {
+   "material": "moly_coating",
+   "smooth": false
+  },
+  "pistao_3|m|29": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "pistao_3|m|30": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_3|m|31": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_3|m|32": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "biela_3|m|33": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "biela_3|m|34": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "biela_3|m|35": {
+   "material": "copper",
+   "smooth": false
+  },
+  "pistao_4|m|36": {
+   "material": "aluminum_machined",
+   "smooth": false
+  },
+  "pistao_4|m|37": {
+   "material": "moly_coating",
+   "smooth": false
+  },
+  "pistao_4|m|38": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "pistao_4|m|39": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_4|m|40": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_4|m|41": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "biela_4|m|42": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "biela_4|m|43": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "biela_4|m|44": {
+   "material": "copper",
+   "smooth": false
+  },
+  "pistao_5|m|45": {
+   "material": "aluminum_machined",
+   "smooth": false
+  },
+  "pistao_5|m|46": {
+   "material": "moly_coating",
+   "smooth": false
+  },
+  "pistao_5|m|47": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "pistao_5|m|48": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_5|m|49": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_5|m|50": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "biela_5|m|51": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "biela_5|m|52": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "biela_5|m|53": {
+   "material": "copper",
+   "smooth": false
+  },
+  "pistao_6|m|54": {
+   "material": "aluminum_machined",
+   "smooth": false
+  },
+  "pistao_6|m|55": {
+   "material": "moly_coating",
+   "smooth": false
+  },
+  "pistao_6|m|56": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "pistao_6|m|57": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_6|m|58": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_6|m|59": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "biela_6|m|60": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "biela_6|m|61": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "biela_6|m|62": {
+   "material": "copper",
+   "smooth": false
+  },
+  "pistao_7|m|63": {
+   "material": "aluminum_machined",
+   "smooth": false
+  },
+  "pistao_7|m|64": {
+   "material": "moly_coating",
+   "smooth": false
+  },
+  "pistao_7|m|65": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "pistao_7|m|66": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_7|m|67": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_7|m|68": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "biela_7|m|69": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "biela_7|m|70": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "biela_7|m|71": {
+   "material": "copper",
+   "smooth": false
+  },
+  "pistao_8|m|72": {
+   "material": "aluminum_machined",
+   "smooth": false
+  },
+  "pistao_8|m|73": {
+   "material": "moly_coating",
+   "smooth": false
+  },
+  "pistao_8|m|74": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "pistao_8|m|75": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_8|m|76": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "pistao_8|m|77": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "biela_8|m|78": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "biela_8|m|79": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "biela_8|m|80": {
+   "material": "copper",
+   "smooth": false
+  },
+  "capas_mancal|m|81": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "capas_mancal|m|82": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|83": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|84": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|85": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|86": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|87": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|88": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "capas_mancal|m|89": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|90": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|91": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|92": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|93": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|94": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|95": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "capas_mancal|m|96": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|97": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|98": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|99": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|100": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|101": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|102": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "capas_mancal|m|103": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|104": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|105": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|106": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|107": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|108": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|109": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "capas_mancal|m|110": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|111": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|112": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|113": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|114": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "capas_mancal|m|115": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "comando|m|116": {
+   "material": "steel_machined",
+   "smooth": true
+  },
+  "corrente|crank|117": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "corrente|cam|118": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "corrente|chain|119": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|120": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|121": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|122": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|123": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|124": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|125": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|126": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|127": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|128": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|129": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|130": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|131": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|132": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|133": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|134": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|135": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|136": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|137": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|138": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|139": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|140": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|141": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|142": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|143": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|144": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|145": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|146": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|147": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|148": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|149": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|150": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|151": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|152": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|153": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|154": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|155": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|156": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|157": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|158": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|159": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|160": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|161": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|162": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|163": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|164": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|165": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|166": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|167": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|168": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|169": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|170": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|171": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|172": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|173": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|174": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|175": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|176": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|177": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|178": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|179": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|180": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|181": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|182": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|183": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|184": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|185": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|186": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|187": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|188": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|189": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|190": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|191": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|192": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|193": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|194": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|195": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|196": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|197": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|198": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|199": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|200": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|201": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|202": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|203": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|204": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|205": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|206": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|207": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|208": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|209": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|210": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|211": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|212": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|213": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|214": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|215": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|216": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|217": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|218": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|219": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|220": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|221": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|222": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|223": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|224": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|225": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|226": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|227": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|228": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|229": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|230": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|231": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|232": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|233": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|234": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|235": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|236": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|237": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|238": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|239": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|240": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|241": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|242": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|243": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|244": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|245": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|246": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|247": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "corrente|chain|248": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "cabecote_e|m|249": {
+   "material": "aluminum_cast",
+   "smooth": false
+  },
+  "cabecote_d|m|250": {
+   "material": "aluminum_cast",
+   "smooth": false
+  },
+  "tuchos|1E|251": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_e|1E|252": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_e|1E|253": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_e|fixo|254": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_e|1E|255": {
+   "material": "inconel",
+   "smooth": false
+  },
+  "valvulas_e|1E|256": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_e|1Es|257": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|1I|258": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_e|1I|259": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_e|1I|260": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_e|fixo|261": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_e|1I|262": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "valvulas_e|1I|263": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_e|1Is|264": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|2E|265": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_d|2E|266": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_d|2E|267": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_d|fixo|268": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_d|2E|269": {
+   "material": "inconel",
+   "smooth": false
+  },
+  "valvulas_d|2E|270": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_d|2Es|271": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|2I|272": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_d|2I|273": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_d|2I|274": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_d|fixo|275": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_d|2I|276": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "valvulas_d|2I|277": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_d|2Is|278": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|3I|279": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_e|3I|280": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_e|3I|281": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_e|fixo|282": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_e|3I|283": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "valvulas_e|3I|284": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_e|3Is|285": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|3E|286": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_e|3E|287": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_e|3E|288": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_e|fixo|289": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_e|3E|290": {
+   "material": "inconel",
+   "smooth": false
+  },
+  "valvulas_e|3E|291": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_e|3Es|292": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|4I|293": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_d|4I|294": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_d|4I|295": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_d|fixo|296": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_d|4I|297": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "valvulas_d|4I|298": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_d|4Is|299": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|4E|300": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_d|4E|301": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_d|4E|302": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_d|fixo|303": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_d|4E|304": {
+   "material": "inconel",
+   "smooth": false
+  },
+  "valvulas_d|4E|305": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_d|4Es|306": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|5E|307": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_e|5E|308": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_e|5E|309": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_e|fixo|310": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_e|5E|311": {
+   "material": "inconel",
+   "smooth": false
+  },
+  "valvulas_e|5E|312": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_e|5Es|313": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|5I|314": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_e|5I|315": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_e|5I|316": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_e|fixo|317": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_e|5I|318": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "valvulas_e|5I|319": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_e|5Is|320": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|6E|321": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_d|6E|322": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_d|6E|323": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_d|fixo|324": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_d|6E|325": {
+   "material": "inconel",
+   "smooth": false
+  },
+  "valvulas_d|6E|326": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_d|6Es|327": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|6I|328": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_d|6I|329": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_d|6I|330": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_d|fixo|331": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_d|6I|332": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "valvulas_d|6I|333": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_d|6Is|334": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|7I|335": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_e|7I|336": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_e|7I|337": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_e|fixo|338": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_e|7I|339": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "valvulas_e|7I|340": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_e|7Is|341": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|7E|342": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_e|7E|343": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_e|7E|344": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_e|fixo|345": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_e|7E|346": {
+   "material": "inconel",
+   "smooth": false
+  },
+  "valvulas_e|7E|347": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_e|7Es|348": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|8I|349": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_d|8I|350": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_d|8I|351": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_d|fixo|352": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_d|8I|353": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "valvulas_d|8I|354": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_d|8Is|355": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|8E|356": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "varetas_d|8E|357": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balancins_d|8E|358": {
+   "material": "steel_forged",
+   "smooth": false
+  },
+  "balancins_d|fixo|359": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "valvulas_d|8E|360": {
+   "material": "inconel",
+   "smooth": false
+  },
+  "valvulas_d|8E|361": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "valvulas_d|8Es|362": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tuchos|fixo|363": {
+   "material": "plastic_black",
+   "smooth": false
+  },
+  "tuchos|fixo|364": {
+   "material": "plastic_black",
+   "smooth": false
+  },
+  "tuchos|fixo|365": {
+   "material": "plastic_black",
+   "smooth": false
+  },
+  "tuchos|fixo|366": {
+   "material": "plastic_black",
+   "smooth": false
+  },
+  "tampa_valvulas_e|m|367": {
+   "material": "paint_black",
+   "smooth": false
+  },
+  "bobinas|m|368": {
+   "material": "plastic_black",
+   "smooth": false
+  },
+  "bobinas|m|369": {
+   "material": "rubber",
+   "smooth": false
+  },
+  "bobinas|m|370": {
+   "material": "plastic_black",
+   "smooth": false
+  },
+  "bobinas|m|371": {
+   "material": "rubber",
+   "smooth": false
+  },
+  "bobinas|m|372": {
+   "material": "plastic_black",
+   "smooth": false
+  },
+  "bobinas|m|373": {
+   "material": "rubber",
+   "smooth": false
+  },
+  "bobinas|m|374": {
+   "material": "plastic_black",
+   "smooth": false
+  },
+  "bobinas|m|375": {
+   "material": "rubber",
+   "smooth": false
+  },
+  "escape_e|m|376": {
+   "material": "iron_cast",
+   "smooth": false
+  },
+  "velas|m|377": {
+   "material": "zinc_plated",
+   "smooth": false
+  },
+  "velas|m|378": {
+   "material": "ceramic",
+   "smooth": false
+  },
+  "velas|m|379": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "velas|m|380": {
+   "material": "zinc_plated",
+   "smooth": false
+  },
+  "velas|m|381": {
+   "material": "ceramic",
+   "smooth": false
+  },
+  "velas|m|382": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "velas|m|383": {
+   "material": "zinc_plated",
+   "smooth": false
+  },
+  "velas|m|384": {
+   "material": "ceramic",
+   "smooth": false
+  },
+  "velas|m|385": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "velas|m|386": {
+   "material": "zinc_plated",
+   "smooth": false
+  },
+  "velas|m|387": {
+   "material": "ceramic",
+   "smooth": false
+  },
+  "velas|m|388": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "tampa_valvulas_d|m|389": {
+   "material": "paint_black",
+   "smooth": false
+  },
+  "bobinas|m|390": {
+   "material": "plastic_black",
+   "smooth": false
+  },
+  "bobinas|m|391": {
+   "material": "rubber",
+   "smooth": false
+  },
+  "bobinas|m|392": {
+   "material": "plastic_black",
+   "smooth": false
+  },
+  "bobinas|m|393": {
+   "material": "rubber",
+   "smooth": false
+  },
+  "bobinas|m|394": {
+   "material": "plastic_black",
+   "smooth": false
+  },
+  "bobinas|m|395": {
+   "material": "rubber",
+   "smooth": false
+  },
+  "bobinas|m|396": {
+   "material": "plastic_black",
+   "smooth": false
+  },
+  "bobinas|m|397": {
+   "material": "rubber",
+   "smooth": false
+  },
+  "escape_d|m|398": {
+   "material": "iron_cast",
+   "smooth": false
+  },
+  "velas|m|399": {
+   "material": "zinc_plated",
+   "smooth": false
+  },
+  "velas|m|400": {
+   "material": "ceramic",
+   "smooth": false
+  },
+  "velas|m|401": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "velas|m|402": {
+   "material": "zinc_plated",
+   "smooth": false
+  },
+  "velas|m|403": {
+   "material": "ceramic",
+   "smooth": false
+  },
+  "velas|m|404": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "velas|m|405": {
+   "material": "zinc_plated",
+   "smooth": false
+  },
+  "velas|m|406": {
+   "material": "ceramic",
+   "smooth": false
+  },
+  "velas|m|407": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "velas|m|408": {
+   "material": "zinc_plated",
+   "smooth": false
+  },
+  "velas|m|409": {
+   "material": "ceramic",
+   "smooth": false
+  },
+  "velas|m|410": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "bobinas|m|411": {
+   "material": "rubber",
+   "smooth": false
+  },
+  "coletor_admissao|m|412": {
+   "material": "composite_black",
+   "smooth": false
+  },
+  "coletor_admissao|m|413": {
+   "material": "aluminum_dark",
+   "smooth": false
+  },
+  "corpo_borboleta|m|414": {
+   "material": "aluminum_machined",
+   "smooth": false
+  },
+  "corpo_borboleta|m|415": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "carter|m|416": {
+   "material": "aluminum_cast",
+   "smooth": false
+  },
+  "carter|m|417": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tampa_distribuicao|m|418": {
+   "material": "aluminum_cast",
+   "smooth": false
+  },
+  "bomba_agua|m|419": {
+   "material": "aluminum_cast",
+   "smooth": false
+  },
+  "bomba_agua|polia|420": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "balanceiro|m|421": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "balanceiro|m|422": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "balanceiro|m|423": {
+   "material": "rubber",
+   "smooth": false
+  },
+  "volante|m|424": {
+   "material": "steel_dark",
+   "smooth": false
+  }
+ },
+ "motions": {
+  "virabrequim~m": {
+   "kind": "rotate",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": 1
+  },
+  "pistao_1~m": {
+   "kind": "slider_crank",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "r": 46.0,
+   "l": 154.9,
+   "phi0": 0.0
+  },
+  "biela_1~m": {
+   "kind": "conrod",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "x": -178.89000000000001,
+   "r": 46.0,
+   "l": 154.9,
+   "pin0": 45.0,
+   "bank": 45.0
+  },
+  "pistao_2~m": {
+   "kind": "slider_crank",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "r": 46.0,
+   "l": 154.9,
+   "phi0": 90.0
+  },
+  "biela_2~m": {
+   "kind": "conrod",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "x": -156.39000000000001,
+   "r": 46.0,
+   "l": 154.9,
+   "pin0": 45.0,
+   "bank": -45.0
+  },
+  "pistao_3~m": {
+   "kind": "slider_crank",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "r": 46.0,
+   "l": 154.9,
+   "phi0": 90.0
+  },
+  "biela_3~m": {
+   "kind": "conrod",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "x": -67.13,
+   "r": 46.0,
+   "l": 154.9,
+   "pin0": 135.0,
+   "bank": 45.0
+  },
+  "pistao_4~m": {
+   "kind": "slider_crank",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "r": 46.0,
+   "l": 154.9,
+   "phi0": 180.0
+  },
+  "biela_4~m": {
+   "kind": "conrod",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "x": -44.63,
+   "r": 46.0,
+   "l": 154.9,
+   "pin0": 135.0,
+   "bank": -45.0
+  },
+  "pistao_5~m": {
+   "kind": "slider_crank",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "r": 46.0,
+   "l": 154.9,
+   "phi0": 270.0
+  },
+  "biela_5~m": {
+   "kind": "conrod",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "x": 44.63,
+   "r": 46.0,
+   "l": 154.9,
+   "pin0": 315.0,
+   "bank": 45.0
+  },
+  "pistao_6~m": {
+   "kind": "slider_crank",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "r": 46.0,
+   "l": 154.9,
+   "phi0": 360.0
+  },
+  "biela_6~m": {
+   "kind": "conrod",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "x": 67.13,
+   "r": 46.0,
+   "l": 154.9,
+   "pin0": 315.0,
+   "bank": -45.0
+  },
+  "pistao_7~m": {
+   "kind": "slider_crank",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "r": 46.0,
+   "l": 154.9,
+   "phi0": 180.0
+  },
+  "biela_7~m": {
+   "kind": "conrod",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "x": 156.39000000000001,
+   "r": 46.0,
+   "l": 154.9,
+   "pin0": 225.0,
+   "bank": 45.0
+  },
+  "pistao_8~m": {
+   "kind": "slider_crank",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "r": 46.0,
+   "l": 154.9,
+   "phi0": 270.0
+  },
+  "biela_8~m": {
+   "kind": "conrod",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "x": 178.89000000000001,
+   "r": 46.0,
+   "l": 154.9,
+   "pin0": 225.0,
+   "bank": -45.0
+  },
+  "comando~m": {
+   "kind": "rotate",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    135.0
+   ],
+   "ratio": 0.5
+  },
+  "corrente~crank": {
+   "kind": "rotate",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": 1
+  },
+  "corrente~cam": {
+   "kind": "rotate",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    135.0
+   ],
+   "ratio": 0.5
+  },
+  "tuchos~1E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 250.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_e~1E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 250.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_e~1E": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    -198.89000000000001,
+    -253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": 250.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_e~1E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": 250.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_e~1Es": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    -198.89000000000001,
+    -225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": 250.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~1I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": -250.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_e~1I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": -250.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_e~1I": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    -158.89000000000001,
+    -253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": -250.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_e~1I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": -250.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_e~1Is": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    -158.89000000000001,
+    -225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": -250.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~2E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 520.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_d~2E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 520.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_d~2E": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "point": [
+    -176.39000000000001,
+    253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": 520.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_d~2E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": 520.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_d~2Es": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    -176.39000000000001,
+    225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": 520.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~2I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 20.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_d~2I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 20.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_d~2I": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "point": [
+    -136.39000000000001,
+    253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": 20.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_d~2I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": 20.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_d~2Is": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    -136.39000000000001,
+    225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": 20.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~3I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 380.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_e~3I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 380.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_e~3I": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    -87.13,
+    -253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": 380.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_e~3I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": 380.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_e~3Is": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    -87.13,
+    -225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": 380.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~3E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 880.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_e~3E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 880.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_e~3E": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    -47.129999999999995,
+    -253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": 880.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_e~3E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": 880.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_e~3Es": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    -47.129999999999995,
+    -225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": 880.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~4I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 290.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_d~4I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 290.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_d~4I": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "point": [
+    -64.63,
+    253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": 290.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_d~4I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": 290.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_d~4Is": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    -64.63,
+    225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": 290.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~4E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 790.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_d~4E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 790.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_d~4E": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "point": [
+    -24.630000000000003,
+    253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": 790.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_d~4E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": 790.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_d~4Es": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    -24.630000000000003,
+    225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": 790.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~5E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 700.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_e~5E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 700.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_e~5E": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    24.630000000000003,
+    -253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": 700.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_e~5E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": 700.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_e~5Es": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    24.630000000000003,
+    -225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": 700.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~5I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 200.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_e~5I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 200.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_e~5I": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    64.63,
+    -253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": 200.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_e~5I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": 200.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_e~5Is": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    64.63,
+    -225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": 200.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~6E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 610.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_d~6E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 610.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_d~6E": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "point": [
+    47.129999999999995,
+    253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": 610.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_d~6E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": 610.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_d~6Es": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    47.129999999999995,
+    225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": 610.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~6I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 110.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_d~6I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 110.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_d~6I": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "point": [
+    87.13,
+    253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": 110.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_d~6I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": 110.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_d~6Is": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    87.13,
+    225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": 110.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~7I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": -70.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_e~7I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": -70.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_e~7I": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    136.39000000000001,
+    -253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": -70.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_e~7I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": -70.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_e~7Is": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    136.39000000000001,
+    -225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": -70.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~7E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 430.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_e~7E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 430.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_e~7E": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    176.39000000000001,
+    -253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": 430.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_e~7E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": 430.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_e~7Es": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    176.39000000000001,
+    -225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": 430.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~8I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": -160.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_d~8I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": -160.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_d~8I": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "point": [
+    158.89000000000001,
+    253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": -160.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_d~8I": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": -160.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_d~8Is": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    158.89000000000001,
+    225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": -160.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "tuchos~8E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 340.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "varetas_d~8E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "peak": 340.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "balancins_d~8E": {
+   "kind": "rocker",
+   "drive": "crank",
+   "axis": [
+    -1,
+    0,
+    0
+   ],
+   "point": [
+    198.89000000000001,
+    253.99982687001972,
+    275.48173088246705
+   ],
+   "arm": 14.81,
+   "peak": 340.0,
+   "lift": 7.6,
+   "dur": 250.0
+  },
+  "valvulas_d~8E": {
+   "kind": "follower",
+   "drive": "crank",
+   "axis": [
+    0,
+    -0.7071067811865476,
+    -0.7071067811865476
+   ],
+   "peak": 340.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "valvulas_d~8Es": {
+   "kind": "spring",
+   "drive": "crank",
+   "axis": [
+    0,
+    0.7071067811865476,
+    0.7071067811865476
+   ],
+   "seat": [
+    198.89000000000001,
+    225.14279912979674,
+    211.0006635060658
+   ],
+   "height": 44.0,
+   "peak": 340.0,
+   "lift": 12.92,
+   "dur": 250.0
+  },
+  "bomba_agua~polia": {
+   "kind": "rotate",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    150
+   ],
+   "ratio": 1.1
+  },
+  "balanceiro~m": {
+   "kind": "rotate",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": 1
+  },
+  "volante~m": {
+   "kind": "rotate",
+   "drive": "crank",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": 1
+  }
+ },
+ "extra": {
+  "drivers": {
+   "crank": {
+    "label": "virabrequim",
+    "rpm": 50
+   }
+  },
+  "firing_order": [
+   1,
+   8,
+   7,
+   2,
+   6,
+   5,
+   4,
+   3
+  ],
+  "dimensions": {
+   "bore": 96.0,
+   "stroke": 92.0,
+   "rod": 154.9,
+   "spacing": 111.76,
+   "deck": 234.4,
+   "compression_height": 33.5
+  }
+ }
+}

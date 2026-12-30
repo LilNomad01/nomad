@@ -1,0 +1,627 @@
+{
+ "id": "watch",
+ "title": "Rel\u00f3gio mec\u00e2nico ETA 6497-1",
+ "parts": [
+  {
+   "id": "cristal",
+   "name": "Cristal de safira",
+   "explode": [
+    0.0,
+    0.0,
+    40.0
+   ],
+   "stage": 0,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "luneta",
+   "name": "Luneta",
+   "explode": [
+    0.0,
+    0.0,
+    31.0
+   ],
+   "stage": 0,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "ponteiros",
+   "name": "Ponteiros",
+   "explode": [
+    0.0,
+    0.0,
+    21.0
+   ],
+   "stage": 1,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "mostrador",
+   "name": "Mostrador",
+   "explode": [
+    0.0,
+    0.0,
+    12.0
+   ],
+   "stage": 2,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "caixa",
+   "name": "Caixa de a\u00e7o e coroa",
+   "explode": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "stage": 9,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "fundo",
+   "name": "Fundo de safira",
+   "explode": [
+    0.0,
+    0.0,
+    -62.0
+   ],
+   "stage": 0,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "ponte_balanco",
+   "name": "Ponte do balan\u00e7o (Etachron)",
+   "explode": [
+    -10.0,
+    -16.0,
+    -50.0
+   ],
+   "stage": 2,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "ponte_tambor",
+   "name": "Ponte do tambor, catraca e roda de coroa",
+   "explode": [
+    8.0,
+    12.0,
+    -48.0
+   ],
+   "stage": 2,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "ponte_rodagem",
+   "name": "Ponte da rodagem",
+   "explode": [
+    -4.0,
+    2.0,
+    -42.0
+   ],
+   "stage": 2,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "balanco",
+   "name": "Balan\u00e7o e espiral",
+   "explode": [
+    -10.0,
+    -16.0,
+    -36.0
+   ],
+   "stage": 3,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "tambor",
+   "name": "Tambor (mola real)",
+   "explode": [
+    8.0,
+    12.0,
+    -32.0
+   ],
+   "stage": 4,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "ancora",
+   "name": "\u00c2ncora",
+   "explode": [
+    -8.0,
+    -10.0,
+    -27.0
+   ],
+   "stage": 4,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "roda_escape",
+   "name": "Roda de escape",
+   "explode": [
+    -8.0,
+    -4.0,
+    -22.0
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "rodagem",
+   "name": "Rodas de centro, terceira e quarta",
+   "explode": [
+    0.0,
+    0.0,
+    -16.0
+   ],
+   "stage": 5,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "platina",
+   "name": "Platina",
+   "explode": [
+    0.0,
+    0.0,
+    -8.0
+   ],
+   "stage": 6,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "corda",
+   "name": "Haste e pinh\u00e3o de corda",
+   "explode": [
+    26.0,
+    0.0,
+    -4.0
+   ],
+   "stage": 1,
+   "layer": "internal",
+   "minor": false
+  }
+ ],
+ "items": {
+  "rodagem|centro|0": {
+   "material": "gold",
+   "smooth": false
+  },
+  "rodagem|terceira|1": {
+   "material": "gold",
+   "smooth": false
+  },
+  "rodagem|quarta|2": {
+   "material": "gold",
+   "smooth": false
+  },
+  "roda_escape|m|3": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "ancora|m|4": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "ancora|m|5": {
+   "material": "ruby",
+   "smooth": false
+  },
+  "balanco|m|6": {
+   "material": "gold",
+   "smooth": false
+  },
+  "balanco|m|7": {
+   "material": "gold",
+   "smooth": false
+  },
+  "balanco|m|8": {
+   "material": "blued_steel",
+   "smooth": true
+  },
+  "balanco|m|9": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "balanco|m|10": {
+   "material": "ruby",
+   "smooth": false
+  },
+  "tambor|m|11": {
+   "material": "brass",
+   "smooth": false
+  },
+  "tambor|mola|12": {
+   "material": "blued_steel",
+   "smooth": true
+  },
+  "tambor|m|13": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "platina|m|14": {
+   "material": "rhodium",
+   "smooth": false
+  },
+  "platina|m|15": {
+   "material": "ruby",
+   "smooth": false
+  },
+  "platina|m|16": {
+   "material": "ruby",
+   "smooth": false
+  },
+  "platina|m|17": {
+   "material": "ruby",
+   "smooth": false
+  },
+  "platina|m|18": {
+   "material": "ruby",
+   "smooth": false
+  },
+  "platina|m|19": {
+   "material": "ruby",
+   "smooth": false
+  },
+  "ponte_rodagem|m|20": {
+   "material": "rhodium",
+   "smooth": false
+  },
+  "ponte_rodagem|m|21": {
+   "material": "ruby",
+   "smooth": false
+  },
+  "ponte_rodagem|m|22": {
+   "material": "ruby",
+   "smooth": false
+  },
+  "ponte_rodagem|m|23": {
+   "material": "ruby",
+   "smooth": false
+  },
+  "ponte_rodagem|m|24": {
+   "material": "rhodium",
+   "smooth": false
+  },
+  "ponte_rodagem|m|25": {
+   "material": "ruby",
+   "smooth": false
+  },
+  "ponte_tambor|m|26": {
+   "material": "rhodium",
+   "smooth": false
+  },
+  "ponte_tambor|catraca|27": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "ponte_tambor|roda_coroa|28": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "ponte_tambor|m|29": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "ponte_balanco|m|30": {
+   "material": "rhodium",
+   "smooth": false
+  },
+  "ponte_balanco|m|31": {
+   "material": "ruby",
+   "smooth": false
+  },
+  "ponte_balanco|m|32": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "ponte_rodagem|m|33": {
+   "material": "blued_steel",
+   "smooth": false
+  },
+  "ponte_rodagem|m|34": {
+   "material": "blued_steel",
+   "smooth": false
+  },
+  "ponte_rodagem|m|35": {
+   "material": "blued_steel",
+   "smooth": false
+  },
+  "ponte_tambor|m|36": {
+   "material": "blued_steel",
+   "smooth": false
+  },
+  "ponte_tambor|m|37": {
+   "material": "blued_steel",
+   "smooth": false
+  },
+  "ponte_tambor|m|38": {
+   "material": "blued_steel",
+   "smooth": false
+  },
+  "ponte_balanco|m|39": {
+   "material": "blued_steel",
+   "smooth": false
+  },
+  "corda|m|40": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "mostrador|m|41": {
+   "material": "dial_black",
+   "smooth": false
+  },
+  "mostrador|m|42": {
+   "material": "rhodium",
+   "smooth": false
+  },
+  "mostrador|m|43": {
+   "material": "paint_white",
+   "smooth": false
+  },
+  "ponteiros|hora|44": {
+   "material": "rhodium",
+   "smooth": false
+  },
+  "ponteiros|minuto|45": {
+   "material": "rhodium",
+   "smooth": false
+  },
+  "ponteiros|segundo|46": {
+   "material": "rhodium",
+   "smooth": false
+  },
+  "caixa|m|47": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "caixa|m|48": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "caixa|m|49": {
+   "material": "plastic_gray",
+   "smooth": false
+  },
+  "luneta|m|50": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "cristal|m|51": {
+   "material": "sapphire",
+   "smooth": false
+  },
+  "fundo|m|52": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "fundo|m|53": {
+   "material": "sapphire",
+   "smooth": false
+  }
+ },
+ "motions": {
+  "rodagem~centro": {
+   "kind": "rotate",
+   "drive": "tempo",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "point": [
+    0.0,
+    0.0,
+    0
+   ],
+   "ratio": -0.0002777777777777778
+  },
+  "rodagem~terceira": {
+   "kind": "rotate",
+   "drive": "tempo",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "point": [
+    -6.676711956521738,
+    -2.6947202915404156,
+    0
+   ],
+   "ratio": 0.0022222222222222222
+  },
+  "rodagem~quarta": {
+   "kind": "rotate",
+   "drive": "tempo",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "point": [
+    -11.5,
+    0.0,
+    0
+   ],
+   "ratio": -0.016666666666666666
+  },
+  "roda_escape~m": {
+   "kind": "step",
+   "drive": "tempo",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "point": [
+    -9.362945049069008,
+    -4.096021989284401,
+    0
+   ],
+   "teeth": 15,
+   "hz": 2.5,
+   "base_rps": 1,
+   "dir": 1
+  },
+  "ancora~m": {
+   "kind": "oscillate",
+   "drive": "tempo",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "point": [
+    -7.836477226975443,
+    -7.021751981630402,
+    0
+   ],
+   "amplitude": 270,
+   "hz": 2.5,
+   "base_rps": 1,
+   "snap": 8
+  },
+  "balanco~m": {
+   "kind": "oscillate",
+   "drive": "tempo",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "point": [
+    -5.5,
+    -11.5,
+    0
+   ],
+   "amplitude": 270,
+   "hz": 2.5,
+   "base_rps": 1
+  },
+  "tambor~m": {
+   "kind": "rotate",
+   "drive": "tempo",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "point": [
+    4.8,
+    8.3136,
+    0
+   ],
+   "ratio": 3.968253968253968e-05
+  },
+  "ponteiros~hora": {
+   "kind": "rotate",
+   "drive": "tempo",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": -2.3148148148148147e-05
+  },
+  "ponteiros~minuto": {
+   "kind": "rotate",
+   "drive": "tempo",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": -0.0002777777777777778
+  },
+  "ponteiros~segundo": {
+   "kind": "rotate",
+   "drive": "tempo",
+   "axis": [
+    0,
+    0,
+    1
+   ],
+   "point": [
+    -11.5,
+    0.0,
+    0
+   ],
+   "ratio": -0.016666666666666666
+  }
+ },
+ "extra": {
+  "drivers": {
+   "tempo": {
+    "label": "tempo real (s)",
+    "rpm": 60
+   }
+  },
+  "train": {
+   "center": 80,
+   "third": 75,
+   "fourth": 70,
+   "escape": 15,
+   "pinions": [
+    10,
+    10,
+    7
+   ],
+   "barrel": 84,
+   "center_pinion": 12
+  },
+  "positions": {
+   "center": [
+    0.0,
+    0.0
+   ],
+   "third": [
+    -6.676711956521738,
+    -2.6947202915404156
+   ],
+   "fourth": [
+    -11.5,
+    0.0
+   ],
+   "escape": [
+    -9.362945049069008,
+    -4.096021989284401
+   ],
+   "pallet": [
+    -7.836477226975443,
+    -7.021751981630402
+   ],
+   "balance": [
+    -5.5,
+    -11.5
+   ],
+   "barrel": [
+    4.8,
+    8.3136
+   ]
+  }
+ }
+}

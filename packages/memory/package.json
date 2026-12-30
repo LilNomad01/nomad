@@ -1,0 +1,1 @@
+{ "name": "@nomad/memory", "version": "0.1.0", "private": true, "type": "module", "exports": { ".": "./src/index.ts" }, "dependencies": { "@nomad/shared":"workspace:*","@nomad/database":"workspace:*","@nomad/security":"workspace:*","drizzle-orm":"^0.45.4" } }

@@ -1,0 +1,1 @@
+{"name":"@nomad/orchestrator","version":"0.1.0","private":true,"type":"module","exports":{".":"./src/index.ts"},"dependencies":{"@e2b/desktop":"2.5.1","@nomad/database":"workspace:*","@nomad/memory":"workspace:*","@nomad/security":"workspace:*","@nomad/shared":"workspace:*","@vercel/sandbox":"5.4.1","drizzle-orm":"^0.45.4","screen-relay":"0.2.0"}}

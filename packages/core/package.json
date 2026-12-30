@@ -1,0 +1,19 @@
+{
+  "name": "@nomad/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@nomad/shared": "workspace:*",
+    "@nomad/database": "workspace:*",
+    "@nomad/security": "workspace:*",
+    "@nomad/memory": "workspace:*",
+    "@nomad/orchestrator": "workspace:*",
+    "zod": "^4.6.7",
+    "drizzle-orm": "^0.45.4",
+    "@nomad/connectors": "workspace:*"
+  }
+}

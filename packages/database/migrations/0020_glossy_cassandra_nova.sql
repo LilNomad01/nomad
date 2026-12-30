@@ -1,0 +1,1 @@
+ALTER TABLE "spatial_state" ADD COLUMN "scene" jsonb;

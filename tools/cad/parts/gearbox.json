@@ -1,0 +1,836 @@
+{
+ "id": "gearbox",
+ "title": "C\u00e2mbio manual TREMEC T-5 (5 marchas)",
+ "parts": [
+  {
+   "id": "carcaca",
+   "name": "Carca\u00e7a de alum\u00ednio",
+   "explode": [
+    0.0,
+    0.0,
+    230.0
+   ],
+   "stage": 0,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "tampa_superior",
+   "name": "Tampa superior e alavanca",
+   "explode": [
+    0.0,
+    0.0,
+    420.0
+   ],
+   "stage": 0,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "extensao",
+   "name": "Extens\u00e3o traseira",
+   "explode": [
+    260.0,
+    0.0,
+    60.0
+   ],
+   "stage": 0,
+   "layer": "exterior",
+   "minor": false
+  },
+  {
+   "id": "garfos",
+   "name": "Garfos e trilhos de engate",
+   "explode": [
+    0.0,
+    0.0,
+    300.0
+   ],
+   "stage": 1,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "arvore_entrada",
+   "name": "\u00c1rvore de entrada (piloto)",
+   "explode": [
+    -200.0,
+    0.0,
+    0.0
+   ],
+   "stage": 2,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "sincronizador_34",
+   "name": "Sincronizador 3\u00aa-4\u00aa",
+   "explode": [
+    -90.0,
+    0.0,
+    120.0
+   ],
+   "stage": 2,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "engrenagem_3",
+   "name": "Engrenagem da 3\u00aa",
+   "explode": [
+    -60.0,
+    0.0,
+    170.0
+   ],
+   "stage": 3,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "engrenagem_2",
+   "name": "Engrenagem da 2\u00aa",
+   "explode": [
+    -20.0,
+    0.0,
+    170.0
+   ],
+   "stage": 3,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "sincronizador_12",
+   "name": "Sincronizador 1\u00aa-2\u00aa",
+   "explode": [
+    0.0,
+    0.0,
+    120.0
+   ],
+   "stage": 3,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "engrenagem_1",
+   "name": "Engrenagem da 1\u00aa",
+   "explode": [
+    30.0,
+    0.0,
+    170.0
+   ],
+   "stage": 3,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "engrenagem_re",
+   "name": "Engrenagem e polia de r\u00e9",
+   "explode": [
+    60.0,
+    160.0,
+    0.0
+   ],
+   "stage": 3,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "quinta",
+   "name": "5\u00aa marcha e sincronizador",
+   "explode": [
+    180.0,
+    0.0,
+    120.0
+   ],
+   "stage": 2,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "arvore_saida",
+   "name": "\u00c1rvore secund\u00e1ria (sa\u00edda)",
+   "explode": [
+    160.0,
+    0.0,
+    0.0
+   ],
+   "stage": 4,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "arvore_intermediaria",
+   "name": "\u00c1rvore intermedi\u00e1ria (cluster)",
+   "explode": [
+    0.0,
+    0.0,
+    -200.0
+   ],
+   "stage": 4,
+   "layer": "internal",
+   "minor": false
+  },
+  {
+   "id": "rolamentos",
+   "name": "Rolamentos de rolos c\u00f4nicos",
+   "explode": [
+    0.0,
+    -200.0,
+    0.0
+   ],
+   "stage": 4,
+   "layer": "internal",
+   "minor": true
+  }
+ ],
+ "items": {
+  "arvore_entrada|m|0": {
+   "material": "steel_machined",
+   "smooth": true
+  },
+  "arvore_intermediaria|m|1": {
+   "material": "steel_machined",
+   "smooth": true
+  },
+  "engrenagem_3|m|2": {
+   "material": "steel_machined",
+   "smooth": true
+  },
+  "arvore_intermediaria|m|3": {
+   "material": "steel_machined",
+   "smooth": true
+  },
+  "engrenagem_2|m|4": {
+   "material": "steel_machined",
+   "smooth": true
+  },
+  "arvore_intermediaria|m|5": {
+   "material": "steel_machined",
+   "smooth": true
+  },
+  "engrenagem_1|m|6": {
+   "material": "steel_machined",
+   "smooth": true
+  },
+  "arvore_intermediaria|m|7": {
+   "material": "steel_machined",
+   "smooth": true
+  },
+  "quinta|g5|8": {
+   "material": "steel_machined",
+   "smooth": true
+  },
+  "arvore_intermediaria|m|9": {
+   "material": "steel_machined",
+   "smooth": true
+  },
+  "arvore_entrada|m|10": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "engrenagem_3|m|11": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "engrenagem_2|m|12": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "engrenagem_1|m|13": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "quinta|g5|14": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "arvore_entrada|m|15": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "arvore_saida|m|16": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "arvore_intermediaria|m|17": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "sincronizador_34|m|18": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "sincronizador_34|m|19": {
+   "material": "brass",
+   "smooth": false
+  },
+  "sincronizador_34|m|20": {
+   "material": "brass",
+   "smooth": false
+  },
+  "sincronizador_34|m_luva|21": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "sincronizador_12|m|22": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "sincronizador_12|m|23": {
+   "material": "brass",
+   "smooth": false
+  },
+  "sincronizador_12|m|24": {
+   "material": "brass",
+   "smooth": false
+  },
+  "sincronizador_12|m_luva|25": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "quinta|sync|26": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "quinta|sync|27": {
+   "material": "brass",
+   "smooth": false
+  },
+  "quinta|sync|28": {
+   "material": "brass",
+   "smooth": false
+  },
+  "quinta|sync_luva|29": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "engrenagem_re|re_principal|30": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "arvore_intermediaria|m|31": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "engrenagem_re|intermediaria|32": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "engrenagem_re|eixo_re|33": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "garfos|garfo_34|34": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "garfos|m|35": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "garfos|garfo_12|36": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "garfos|m|37": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "garfos|garfo_5|38": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "garfos|m|39": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "rolamentos|m|40": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "rolamentos|m|41": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "rolamentos|m|42": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "rolamentos|m|43": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "rolamentos|m|44": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "rolamentos|m|45": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "rolamentos|m|46": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "rolamentos|m|47": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "rolamentos|m|48": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "rolamentos|m|49": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "rolamentos|m|50": {
+   "material": "steel_machined",
+   "smooth": false
+  },
+  "rolamentos|m|51": {
+   "material": "steel_polished",
+   "smooth": false
+  },
+  "carcaca|m|52": {
+   "material": "aluminum_cast",
+   "smooth": false
+  },
+  "tampa_superior|m|53": {
+   "material": "aluminum_cast",
+   "smooth": false
+  },
+  "tampa_superior|m|54": {
+   "material": "steel_dark",
+   "smooth": false
+  },
+  "tampa_superior|m|55": {
+   "material": "rubber",
+   "smooth": false
+  },
+  "extensao|m|56": {
+   "material": "aluminum_cast",
+   "smooth": false
+  }
+ },
+ "motions": {
+  "engrenagem_1~m": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": 0.2988614800759013
+  },
+  "engrenagem_2~m": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": 0.5026014568158168
+  },
+  "engrenagem_3~m": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": 0.7526881720430106
+  },
+  "quinta~g5": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": 1.4743833017077799
+  },
+  "arvore_intermediaria~m": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    -68.0
+   ],
+   "ratio": -0.6774193548387096
+  },
+  "arvore_entrada~m": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio": 1
+  },
+  "arvore_saida~m": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio_by_gear": {
+    "1": 0.2988614800759013,
+    "2": 0.5026014568158168,
+    "3": 0.7526881720430106,
+    "4": 1.0,
+    "5": 1.4743833017077799,
+    "R": -0.31754032258064513,
+    "neutral": 0.0
+   }
+  },
+  "sincronizador_34~m": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio_by_gear": {
+    "1": 0.2988614800759013,
+    "2": 0.5026014568158168,
+    "3": 0.7526881720430106,
+    "4": 1.0,
+    "5": 1.4743833017077799,
+    "R": -0.31754032258064513,
+    "neutral": 0.0
+   }
+  },
+  "sincronizador_34~m_luva": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio_by_gear": {
+    "1": 0.2988614800759013,
+    "2": 0.5026014568158168,
+    "3": 0.7526881720430106,
+    "4": 1.0,
+    "5": 1.4743833017077799,
+    "R": -0.31754032258064513,
+    "neutral": 0.0
+   },
+   "shift_axis": [
+    1,
+    0,
+    0
+   ],
+   "shift_positions": {
+    "3": 9.0,
+    "4": -9.0
+   }
+  },
+  "sincronizador_12~m": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio_by_gear": {
+    "1": 0.2988614800759013,
+    "2": 0.5026014568158168,
+    "3": 0.7526881720430106,
+    "4": 1.0,
+    "5": 1.4743833017077799,
+    "R": -0.31754032258064513,
+    "neutral": 0.0
+   }
+  },
+  "sincronizador_12~m_luva": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio_by_gear": {
+    "1": 0.2988614800759013,
+    "2": 0.5026014568158168,
+    "3": 0.7526881720430106,
+    "4": 1.0,
+    "5": 1.4743833017077799,
+    "R": -0.31754032258064513,
+    "neutral": 0.0
+   },
+   "shift_axis": [
+    1,
+    0,
+    0
+   ],
+   "shift_positions": {
+    "2": -9.0,
+    "1": 9.0
+   }
+  },
+  "quinta~sync": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio_by_gear": {
+    "1": 0.2988614800759013,
+    "2": 0.5026014568158168,
+    "3": 0.7526881720430106,
+    "4": 1.0,
+    "5": 1.4743833017077799,
+    "R": -0.31754032258064513,
+    "neutral": 0.0
+   }
+  },
+  "quinta~sync_luva": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio_by_gear": {
+    "1": 0.2988614800759013,
+    "2": 0.5026014568158168,
+    "3": 0.7526881720430106,
+    "4": 1.0,
+    "5": 1.4743833017077799,
+    "R": -0.31754032258064513,
+    "neutral": 0.0
+   },
+   "shift_axis": [
+    1,
+    0,
+    0
+   ],
+   "shift_positions": {
+    "5": -9.0
+   }
+  },
+  "engrenagem_re~re_principal": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    0,
+    0
+   ],
+   "ratio_by_gear": {
+    "1": 0.2988614800759013,
+    "2": 0.5026014568158168,
+    "3": 0.7526881720430106,
+    "4": 1.0,
+    "5": 1.4743833017077799,
+    "R": -0.31754032258064513,
+    "neutral": 0.0
+   }
+  },
+  "engrenagem_re~intermediaria": {
+   "kind": "rotate",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "point": [
+    0,
+    43.31005852493845,
+    -51.7734375
+   ],
+   "ratio": 0.46187683284457476,
+   "shift_axis": [
+    1,
+    0,
+    0
+   ],
+   "shift_positions": {
+    "R": 0.0,
+    "neutral": 17.0,
+    "1": 17.0,
+    "2": 17.0,
+    "3": 17.0,
+    "4": 17.0,
+    "5": 17.0
+   }
+  },
+  "garfos~garfo_34": {
+   "kind": "shift",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positions": {
+    "3": 9.0,
+    "4": -9.0
+   }
+  },
+  "garfos~garfo_12": {
+   "kind": "shift",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positions": {
+    "2": -9.0,
+    "1": 9.0
+   }
+  },
+  "garfos~garfo_5": {
+   "kind": "shift",
+   "drive": "entrada",
+   "axis": [
+    1,
+    0,
+    0
+   ],
+   "positions": {
+    "5": -9.0
+   }
+  }
+ },
+ "extra": {
+  "drivers": {
+   "entrada": {
+    "label": "\u00e1rvore de entrada",
+    "rpm": 30
+   }
+  },
+  "gears": [
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "R"
+  ],
+  "ratios": {
+   "1": 3.346,
+   "2": 1.9896,
+   "3": 1.3286,
+   "5": 0.6782,
+   "4": 1.0,
+   "R": -3.1492
+  },
+  "teeth": {
+   "entrada": {
+    "principal": 21,
+    "intermediaria": 31
+   },
+   "3": {
+    "principal": 27,
+    "intermediaria": 30
+   },
+   "2": {
+    "principal": 31,
+    "intermediaria": 23
+   },
+   "1": {
+    "principal": 34,
+    "intermediaria": 15
+   },
+   "5": {
+    "principal": 17,
+    "intermediaria": 37
+   },
+   "R": {
+    "principal": 32,
+    "intermediaria": 15,
+    "intermediaria_re": 22
+   }
+  }
+ }
+}
