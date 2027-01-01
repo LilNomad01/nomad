@@ -4,7 +4,7 @@ import { emit, assignTask, recoverStale } from "./tasks";
 import { route } from "./routing";
 import { tickSchedules } from "./schedules";
 import { releaseStaleProactive } from "./proactive";
-import { deliverDue, republishAbandoned } from "./webhooks";
+import { deliverDue, retryDue, republishAbandoned } from "./webhooks";
 import { githubDispatch, githubOps } from "./github-exec";
 import { routineConfig, routineUpkeep } from "./routine";
 import { queueUndelivered } from "./owner-outbox";
@@ -98,7 +98,7 @@ export async function cloudUpkeep(db: Db, o: { force?: boolean } = {}) {
     await step("route", () => routeQueued(db));
     await step("proactive", () => releaseStaleProactive(db));
     await step("republish", () => republishAbandoned(db));
-    await step("deliver", () => deliverDue(db, 10));
+    await step("deliver", () => o.force ? deliverDue(db, 10) : retryDue(db, 10));
     await step("owner_outbox", () => queueUndelivered(db)); // answers the relay stopped waiting for: queued for it, once
     await step("github", () => githubDispatch(db));
     await step("routine", () => routineUpkeep(db)); // Claude Code in the cloud: retries and missed starts

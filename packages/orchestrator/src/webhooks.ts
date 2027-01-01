@@ -3,6 +3,7 @@ import { lookup } from "node:dns/promises";
 import { isIP } from "node:net";
 import { and, eq, inArray, isNull, lte, or, gt, sql } from "drizzle-orm";
 import { eventDeliveries, eventSubscriptions, type Db } from "@nomad/database";
+import { createRetryGate } from "./retry-gate";
 
 /**
  * MCP Events (draft spec, as implemented by ChatGPT Work chats and dots): the catalogue, subscriptions,
@@ -144,6 +145,14 @@ export async function publish(db: Db, name: EventName, data: Record<string, unkn
 
 const BACKOFF = [0, 30, 120, 600, 1800, 7200]; // seconds
 
+// Background checks from both MCP traffic and upkeep share a gate; publish still calls deliverDue immediately.
+const retryGates = new WeakMap<Db, ReturnType<typeof createRetryGate>>();
+export function retryDue(db: Db, limit = 20) {
+  let gate = retryGates.get(db);
+  if (!gate) { gate = createRetryGate(30_000); retryGates.set(db, gate); }
+  return gate(() => deliverDue(db, limit));
+}
+
 /** Sends what is due. Called after publishing and opportunistically (state polls, MCP calls), so no extra server is needed. */
 export async function deliverDue(db: Db, limit = 20) {
   const due = await db.update(eventDeliveries).set({ nextAttemptAt: new Date(Date.now() + 60_000) }) // lease: concurrent runs skip it
@@ -181,11 +190,21 @@ export async function deliverDue(db: Db, limit = 20) {
 export async function republishAbandoned(db: Db) {
   try {
     if (!(await cloudBrainListening(db))) return 0;
-    const rows = await db.execute(sql`select r.id, r.origin, r.created_at, jsonb_array_length(r.attachments) > 0 as has_attachments from requests r
-      where r.status = 'pending' and r.created_at < now() - interval '90 seconds' and r.created_at > now() - interval '6 hours'
-        and (select count(*) from event_deliveries d where d.body like '%' || r.id::text || '%') < 4
-        and not exists (select 1 from event_deliveries d where d.body like '%' || r.id::text || '%' and d.created_at > now() - interval '3 minutes')
-      order by r.created_at limit 5`);
+    // Aggregate actual request-created deliveries once, instead of two substring scans per waiting request.
+    // All outbox bodies are JSON produced by publish(); no schema/data changes are needed.
+    const rows = await db.execute(sql`with candidates as materialized (
+      select id, origin, created_at, jsonb_array_length(attachments) > 0 as has_attachments from requests
+      where status = 'pending' and created_at < now() - interval '90 seconds' and created_at > now() - interval '6 hours'
+    ), delivery_counts as materialized (
+      select body::jsonb -> 'data' ->> 'request_id' as request_id, count(*) as attempts, max(created_at) as last_at
+      from event_deliveries
+      where exists (select 1 from candidates) and body::jsonb ->> 'name' = 'nomad.request.created'
+      group by 1
+    )
+    select r.id, r.origin, r.created_at, r.has_attachments from candidates r
+    left join delivery_counts d on d.request_id = r.id::text
+    where coalesce(d.attempts, 0) < 4 and (d.last_at is null or d.last_at <= now() - interval '3 minutes')
+    order by r.created_at limit 5`);
     let n = 0;
     for (const r of rows.rows as { id: string; origin: string; created_at: string | Date; has_attachments: boolean }[])
       n += await publish(db, "nomad.request.created", { request_id: r.id, origin: r.origin, has_attachments: !!r.has_attachments, created_at: new Date(r.created_at).toISOString(), redelivery: true });

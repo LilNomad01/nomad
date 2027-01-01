@@ -5,6 +5,7 @@ if (typeof document !== "undefined") document.addEventListener("pointerdown", (e
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { coreState, type CoreState } from "../lib/agent-state";
+import { shouldFollowConsole } from "../lib/console-activity";
 import { CORE_LABEL } from "./core";
 import { Icon } from "./icons";
 import { callNative, native, startBridge } from "./desktop";
@@ -130,13 +131,13 @@ export default function Console() {
     const close = () => { es?.close(); es = null; };
     // live updates only while someone is looking or work is in progress, so the server and database can sleep
     const sync = () => {
-      const awake = !document.hidden && (busy.current || Date.now() - touched < 5 * 60_000);
+      const awake = shouldFollowConsole(document.hidden, busy.current, touched, Date.now());
       if (!awake) return close();
       if (!es) { es = new EventSource("/api/stream"); es.addEventListener("change", () => { void reload(); dispatchEvent(new Event("nomad-live")); }); }
     };
     const touch = () => { touched = Date.now(); if (!es && !document.hidden) { void reload(); sync(); } };
     const visible = () => { document.documentElement.dataset.hidden = String(document.hidden); return document.hidden ? close() : touch(); };
-    const events = ["pointerdown", "pointermove", "keydown", "focus", "nomad-touch"] as const;
+    const events = ["pointerdown", "keydown", "wheel", "touchstart", "focus", "nomad-touch"] as const;
     events.forEach((e) => addEventListener(e, touch, { passive: true }));
     document.addEventListener("visibilitychange", visible);
     sync();

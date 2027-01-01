@@ -5,7 +5,7 @@ import { and, eq, inArray, sql } from "drizzle-orm";
 import { agents, type Db } from "@nomad/database";
 import { MemoryService, type Embedder } from "@nomad/memory";
 import { RateLimiter, authenticateAgent, audit, type AgentIdentity } from "@nomad/security";
-import { WATCHABLE, watchEnabled, watchRequest, cloudUpkeep, deliverDue, markAgentStarted, recordPerf, setAgentTest, touchSession } from "@nomad/orchestrator";
+import { WATCHABLE, watchEnabled, watchRequest, cloudUpkeep, retryDue, markAgentStarted, recordPerf, setAgentTest, touchSession } from "@nomad/orchestrator";
 import { buildMcpServer } from "./tools";
 import { sessionOf } from "./sessions";
 import { afterResponse } from "./after";
@@ -85,7 +85,7 @@ export function createMcpApp(opts: McpAppOptions) {
       res.ok ? markCommunicating(identity.slug, req.headers.get("user-agent") ?? "cliente desconhecido") : null, // evidence of communication, never of execution
       res.ok ? markAgentStarted(opts.db, identity.slug) : null, // a triggered cloud session really started (its first call)
       recordPerf(opts.db, "mcp", performance.now() - t0, { ok: res.ok, agent: identity.slug }),
-      deliverDue(opts.db, 3), // retries ride on normal traffic; no extra server
+      retryDue(opts.db, 3), // background retries share a 30 s gate; new events are still delivered immediately
       cloudUpkeep(opts.db), // automations, routing, leases: every agent's call keeps the cloud moving (once a minute at most)
       sessionOf(opts.db, identity.tokenId).then((x) => touchSession(opts.db, identity.slug, x.key, x.client)), // which authorized session made the call
     ]), 8000).catch(() => null));
