@@ -145,6 +145,15 @@ describe("sempre online: acordar agentes e não perder pedidos", () => {
     expect(JSON.parse((await c.db.select().from(eventDeliveries)).find((d) => d.body.includes(r!.id))!.body).data.redelivery).toBe(true);
   });
 
+  it("não confunde eventos de tarefas com tentativas de entrega do pedido", async () => {
+    const [r] = await c.db.insert(requests).values({ content: "novo pedido", status: "pending", createdAt: new Date(Date.now() - 4 * 60_000) }).returning();
+    const [sub] = await c.db.select().from(eventSubscriptions).where(eq(eventSubscriptions.name, "nomad.request.created"));
+    await c.db.insert(eventDeliveries).values(Array.from({ length: 4 }, () => ({ subscriptionId: sub!.id, eventId: crypto.randomUUID(), status: "delivered", body: JSON.stringify({ name: "nomad.task.finished", data: { request_id: r!.id } }) })));
+    await republishAbandoned(c.db);
+    const attempts = (await c.db.select().from(eventDeliveries)).filter((d) => { const e = JSON.parse(d.body); return e.name === "nomad.request.created" && e.data.request_id === r!.id; });
+    expect(attempts.length).toBeGreaterThan(0);
+  });
+
   it("as etapas do coordenador vêm de registros separados", async () => {
     const [p] = await coordinatorPipelines(c.db, ["dot-teste"]);
     expect(p!.authenticated.ok).toBe(true);
